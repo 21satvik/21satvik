@@ -1,8 +1,8 @@
 ### Satvik Kumar
 
 MSc Business Analytics · University College Dublin  
-Previously — data analyst at Canverro, research intern at McGill, R&D intern at Samsung.  
-Based in Dublin. Graduating 2026. Open to AI engineering, software and analytics roles.
+Previously: data analyst at Canverro, research intern at McGill, R&D intern at Samsung.  
+Based in Dublin. MSc awarded 2026, First Class Honours. Open to AI engineering, software and analytics roles.
 
 I build AI systems, the engineering that runs them, and the analysis that checks they worked.
 
@@ -23,9 +23,9 @@ Analytics    Pandas · scikit-learn · XGBoost · statsmodels · Tableau · Powe
 
 | Project | What it does |
 |---|---|
-| [panopticon](https://github.com/21satvik/panopticon) | Observability and hallucination auditing for LLM agents. Scores every claim twice — how assertively it was stated, and whether the retrieved data supports it — and blocks the confident unsupported ones |
+| [panopticon](https://github.com/21satvik/panopticon) | Observability and hallucination auditing for LLM agents. Scores every claim twice, for how assertively it was stated and whether the retrieved data supports it, then blocks the confident unsupported ones |
 | [Revenue Manager Agent](https://github.com/21satvik/revenue-manager-agent) | Hotel revenue analyst on LangChain Deep Agents. 5 typed tools over semantic SQL views, a human-in-the-loop approval gate, 37 tests, CI against a real Postgres |
-| [LogGuard](https://github.com/21satvik/RAG_Log_Analyzer) | RAG log analyser — 4 agents, PII redaction, grounded in your actual infrastructure docs |
+| [LogGuard](https://github.com/21satvik/RAG_Log_Analyzer) | RAG log analyser with 4 agents and PII redaction, grounded in your actual infrastructure docs |
 | [Council](https://github.com/21satvik/council) | Multi-agent debate between 4 roles, with state tracking and two-pass grounded synthesis |
 
 **Engineering**
